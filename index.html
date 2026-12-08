@@ -1,26 +1,301 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalids Portfolio</title>
- </head>
- <body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalid Adem - Developer Portfolio</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --blue:#3b82f6;--violet:#8b5cf6;--cyan:#06b6d4;--pink:#ec4899;
+  --bg:#050510;--surface:rgba(59,130,246,0.08);--glass:rgba(59,130,246,0.1);
+  --glass-border:rgba(139,92,246,0.2);--text:#e2e8f0;--text-dim:#94a3b8;
+  --radius:16px;--glow:0 0 40px rgba(139,92,246,0.15);
+}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.6}
 
-    <h1>Kalid Adem's Portfolio</h1>
+.bg-mesh{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg-mesh .orb{position:absolute;border-radius:50%;filter:blur(80px);animation:float 20s ease-in-out infinite}
+.bg-mesh .orb:nth-child(1){width:500px;height:500px;background:radial-gradient(circle,rgba(59,130,246,0.15),transparent 70%);top:-10%;left:-5%}
+.bg-mesh .orb:nth-child(2){width:400px;height:400px;background:radial-gradient(circle,rgba(139,92,246,0.12),transparent 70%);bottom:10%;right:-5%;animation-delay:-7s}
+.bg-mesh .orb:nth-child(3){width:350px;height:350px;background:radial-gradient(circle,rgba(236,72,153,0.08),transparent 70%);top:40%;left:30%;animation-delay:-14s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-40px) scale(1.1)}66%{transform:translate(-20px,30px) scale(0.9)}}
 
-    <h2>I am Web Developer, Backend Engineer and Python Developer</h2>
-    <hr />
+.container{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 24px}
 
-    <h2><a href="./public/movie-ranking.html">Movie ranking project</a></h2>
-    <img src="./assets/images/Movie-ranking.png" alt="Movie ranking project" height="300"/>
+.glass-nav{position:fixed;top:0;left:0;right:0;z-index:100;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(5,5,16,0.7);border-bottom:1px solid var(--glass-border)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:700;text-decoration:none;color:var(--violet)}
+.nav-brand svg{width:28px;height:28px}
+.nav-links{display:flex;gap:20px}
+.nav-links a{color:var(--text-dim);text-decoration:none;font-size:0.9rem;transition:color 0.3s}
+.nav-links a:hover{color:var(--violet)}
 
-    <h2><a href="./public/birthday-invite.html">Birth Day invite Project</a></h2>
-    <img src="./assets/images/birthday-invite.png" alt="Birthday invite project" height="300"/>
-    
-    <hr />
-    <a href="./public/about.html">About me</a>
-    <a href="./public/contact.html">Contact me</a>
-    
- </body>
- </html>
+.hero{padding:120px 0 60px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;background:var(--glass);border:1px solid var(--glass-border);border-radius:999px;font-size:0.8rem;color:var(--cyan);letter-spacing:1px;margin-bottom:24px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;line-height:1.1;margin-bottom:16px}
+.hero h1 .accent{background:linear-gradient(135deg,var(--blue),var(--violet),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.1rem;color:var(--text-dim);max-width:600px;margin:0 auto 32px}
+.hero-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.hero-btn{padding:12px 28px;border-radius:999px;text-decoration:none;font-size:0.9rem;font-weight:600;transition:all 0.3s}
+.hero-btn.primary{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff}
+.hero-btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(139,92,246,0.3)}
+.hero-btn.secondary{background:var(--glass);border:1px solid var(--glass-border);color:var(--text)}
+.hero-btn.secondary:hover{border-color:var(--violet);color:var(--violet)}
+
+.section-title{font-size:1.6rem;font-weight:700;text-align:center;margin-bottom:40px}
+.section-title .accent{color:var(--violet)}
+
+/* About */
+.about{margin-bottom:80px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-text h3{font-size:1.3rem;margin-bottom:16px;color:var(--text)}
+.about-text p{color:var(--text-dim);font-size:0.95rem;margin-bottom:16px}
+.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.stat-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;padding:20px;text-align:center;backdrop-filter:blur(10px)}
+.stat-num{font-size:1.8rem;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--violet));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-label{font-size:0.8rem;color:var(--text-dim);margin-top:4px}
+
+/* Projects */
+.projects{margin-bottom:80px}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.project-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(10px);transition:transform 0.3s,border-color 0.3s}
+.project-card:hover{transform:translateY(-4px);border-color:var(--violet)}
+.project-img{height:180px;background:linear-gradient(135deg,rgba(59,130,246,0.2),rgba(139,92,246,0.2));display:flex;align-items:center;justify-content:center;font-size:3rem;border-bottom:1px solid var(--glass-border)}
+.project-info{padding:20px}
+.project-info h3{font-size:1.05rem;margin-bottom:8px}
+.project-info p{font-size:0.85rem;color:var(--text-dim);margin-bottom:12px}
+.project-link{color:var(--cyan);text-decoration:none;font-size:0.85rem;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.project-link:hover{color:var(--violet)}
+
+/* Skills */
+.skills{margin-bottom:80px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.skill-tag{background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;padding:16px;text-align:center;font-size:0.88rem;backdrop-filter:blur(10px);transition:border-color 0.3s}
+.skill-tag:hover{border-color:var(--violet)}
+.skill-icon{font-size:1.5rem;margin-bottom:6px}
+
+/* Contact */
+.contact{margin-bottom:80px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.contact-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(10px);text-align:center}
+.contact-card h4{color:var(--violet);margin-bottom:8px;font-size:0.95rem}
+.contact-card p{color:var(--text-dim);font-size:0.9rem}
+.contact-card a{color:var(--cyan);text-decoration:none}
+
+.footer{text-align:center;padding:40px 0;border-top:1px solid var(--glass-border);color:var(--text-dim);font-size:0.85rem}
+.footer a{color:var(--violet);text-decoration:none}
+
+/* Chatbot */
+.chat-toggle{position:fixed;bottom:24px;right:24px;z-index:200;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(139,92,246,0.3);transition:transform 0.3s}
+.chat-toggle:hover{transform:scale(1.1)}
+.chat-toggle svg{width:28px;height:28px;fill:#fff}
+.chat-panel{position:fixed;bottom:90px;right:24px;z-index:200;width:380px;max-height:500px;border-radius:var(--radius);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(5,5,16,0.92);border:1px solid var(--glass-border);display:none;flex-direction:column;box-shadow:var(--glow)}
+.chat-panel.open{display:flex}
+.chat-header{padding:16px;border-bottom:1px solid var(--glass-border);display:flex;align-items:center;justify-content:space-between}
+.chat-header h3{font-size:1rem;color:var(--violet)}
+.chat-close{background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:1.3rem}
+.chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;min-height:200px;max-height:340px}
+.chat-msg{max-width:85%;padding:10px 14px;border-radius:12px;font-size:0.88rem;line-height:1.5}
+.chat-msg.bot{background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.15);align-self:flex-start;color:var(--text)}
+.chat-msg.user{background:rgba(59,130,246,0.15);border:1px solid rgba(59,130,246,0.2);align-self:flex-end;color:var(--text)}
+.chat-input-area{padding:12px;border-top:1px solid var(--glass-border);display:flex;gap:8px}
+.chat-input-area input{flex:1;background:rgba(139,92,246,0.06);border:1px solid var(--glass-border);border-radius:999px;padding:10px 16px;color:var(--text);font-size:0.88rem;outline:none}
+.chat-input-area input::placeholder{color:var(--text-dim)}
+.chat-input-area input:focus{border-color:var(--violet)}
+.chat-input-area button{background:var(--violet);border:none;border-radius:50%;width:38px;height:38px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.chat-input-area button svg{width:18px;height:18px;fill:#fff}
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .chat-panel{width:calc(100% - 32px);right:16px;bottom:84px}
+}
+</style>
+</head>
+<body>
+<div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+
+<nav class="glass-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+      Kalid.dev
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <section class="hero">
+    <div class="hero-badge">WEB DEVELOPER &middot; BACKEND ENGINEER &middot; PYTHON DEV</div>
+    <h1>Hi, I'm <span class="accent">Kalid Adem</span></h1>
+    <p>Junior fullstack developer building modern web applications with Go, Python, React, and more. Based in Addis Ababa, Ethiopia.</p>
+    <div class="hero-links">
+      <a href="#projects" class="hero-btn primary">View Projects</a>
+      <a href="#contact" class="hero-btn secondary">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title">About <span class="accent">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <h3>Building the Future, One Line at a Time</h3>
+        <p>I'm a passionate developer from Ethiopia with experience in fullstack web development, backend engineering, and Python programming. I've worked on projects ranging from CLI tools and APIs to interactive GIS mapping suites.</p>
+        <p>At A2SV, I honed my data structures and algorithms skills in Python, and I enjoy mentoring beginner students at ASTU. I'm always learning and building new things.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Projects Built</div></div>
+        <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Languages</div></div>
+        <div class="stat-card"><div class="stat-num">A2SV</div><div class="stat-label">DSA Training</div></div>
+        <div class="stat-card"><div class="stat-num">ASTU</div><div class="stat-label">University</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-img">&#127902;</div>
+        <div class="project-info">
+          <h3>Movie Ranking</h3>
+          <p>A fun project ranking favorite movies with styled HTML and responsive layout.</p>
+          <a href="./public/movie-ranking.html" class="project-link">View Project &rarr;</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">&#127874;</div>
+        <div class="project-info">
+          <h3>Birthday Invitation</h3>
+          <p>A creative birthday invitation page with event details and RSVP information.</p>
+          <a href="./public/birthday-invite.html" class="project-link">View Project &rarr;</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">&#128187;</div>
+        <div class="project-info">
+          <h3>Portfolio Website</h3>
+          <p>This very website! Built with modern glass morphism design and an AI chatbot assistant.</p>
+          <a href="https://github.com/Kthesword/mywebsite" target="_blank" class="project-link">View on GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
+    <div class="skill-grid">
+      <div class="skill-tag"><div class="skill-icon">&#128013;</div>Python</div>
+      <div class="skill-tag"><div class="skill-icon">&#9881;</div>Go</div>
+      <div class="skill-tag"><div class="skill-icon">&#9883;</div>React</div>
+      <div class="skill-tag"><div class="skill-icon">&#128196;</div>HTML/CSS</div>
+      <div class="skill-tag"><div class="skill-icon">&#9889;</div>JavaScript</div>
+      <div class="skill-tag"><div class="skill-icon">&#128424;</div>TypeScript</div>
+      <div class="skill-tag"><div class="skill-icon">&#128451;</div>PostgreSQL</div>
+      <div class="skill-tag"><div class="skill-icon">&#128640;</div>Git/GitHub</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>&#128231; Email</h4>
+        <p><a href="mailto:kjbuta@gmail.com">kjbuta@gmail.com</a></p>
+      </div>
+      <div class="contact-card">
+        <h4>&#128222; Phone</h4>
+        <p>+251 909 561 875</p>
+      </div>
+      <div class="contact-card">
+        <h4>&#128205; Location</h4>
+        <p>Ayertena, Addis Ababa, Ethiopia</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2024 Kalid Adem &middot; <a href="https://github.com/Kthesword" target="_blank">GitHub</a></p>
+  </footer>
+</div>
+
+<button class="chat-toggle" onclick="toggleChat()" aria-label="Open chat">
+  <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+</button>
+
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-header">
+    <h3>Chat with Kalid's AI</h3>
+    <button class="chat-close" onclick="toggleChat()">&times;</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-msg bot">Hey! I'm Kalid's portfolio assistant. Ask me about his skills, projects, or background!</div>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Ask about Kalid..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()"><svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button>
+  </div>
+</div>
+
+<script>
+const KB=[
+  {k:["who","about","kalid","introduce","yourself"],a:"Kalid Adem is a junior fullstack developer from Addis Ababa, Ethiopia. He specializes in web development, backend engineering, and Python programming. He studied at Adama Science and Technology University (ASTU) and trained in DSA at A2SV."},
+  {k:["skill","tech","stack","language","programming"],a:"Kalid's tech stack includes: Python (DSA, automation, web scraping), Go (CLI tools, REST APIs, backend services), React and TypeScript (frontend), HTML/CSS/JavaScript (web), PostgreSQL (databases), and Git/GitHub for version control."},
+  {k:["project","portfolio","work","built"],a:"Kalid has built 10+ projects including: GitHub Trending Repos CLI (Go), Expense Tracker API (Go/Gin/PostgreSQL), Marketplace (Go/Next.js), ASTU Geophysical Map (Python/Streamlit), Library Management System, Telegram AI Bot, Web Capture tool, and more."},
+  {k:["a2sv","dsa","algorithm","data structure","competitive"],a:"Kalid trained at A2SV (Africa to Silicon Valley) where he built strong skills in Data Structures and Algorithms using Python. He practiced competitive programming and problem-solving, which strengthened his engineering fundamentals."},
+  {k:["astu","university","school","education","study"],a:"Kalid studied at Adama Science and Technology University (ASTU) in Ethiopia. He also mentored and guided beginner students at the ASTU MSJ (Maker Space Junction), helping them learn programming fundamentals."},
+  {k:["go","golang","backend","api","cli"],a:"Kalid has built several Go projects: GitHub Trending Repos CLI (stdlib + Cobra), Expense Tracker API (Gin + GORM + PostgreSQL + JWT), GitHub Activity CLI (stdlib only), and a multi-vendor Marketplace (Go backend + Next.js frontend)."},
+  {k:["python","script","automat"],a:"Kalid is experienced with Python, having built projects like the ASTU Geophysical Map (Streamlit + Folium), Web Capture tool (Playwright), Telegram AI Bot (Telethon), and extensive DSA practice at A2SV."},
+  {k:["contact","email","phone","reach","hire"],a:"You can reach Kalid at: Email: kjbuta@gmail.com, Phone: +251 909 561 875. He's based in Ayertena, Addis Ababa, Ethiopia. Find him on GitHub at github.com/Kthesword."},
+  {k:["location","where","live","based","ethiopia","addis"],a:"Kalid is based in Ayertena, Addis Ababa, Ethiopia. He studied at ASTU (Adama Science and Technology University) in Adama, Ethiopia."},
+  {k:["github","repository","repo","code","open source"],a:"Kalid's GitHub profile is github.com/Kthesword. He has repositories for portfolio, marketplace, expense tracker, GitHub trending repos, geophysical mapping, library management, telegram bot, web capture tool, and competitive programming solutions."},
+  {k:["mentor","teach","guide","student","help"],a:"Kalid has mentored and guided beginner students at ASTU MSJ (Adama Science and Technology University Maker Space Junction), helping newcomers learn programming fundamentals and get started with development."},
+  {k:["frontend","react","web","website","ui"],a:"Kalid builds frontends with React, TypeScript, and modern CSS. He's experienced with Vite, responsive design, and creating polished UIs with glass morphism effects, animated backgrounds, and interactive components."},
+  {k:["database","postgresql","sql","data"],a:"Kalid works with PostgreSQL for backend projects. His Expense Tracker API uses GORM with PostgreSQL for data persistence, and his Marketplace project uses PostgreSQL for multi-vendor e-commerce data."},
+  {k:["hire","freelance","available","work together","collaborate"],a:"Kalid is open to opportunities! He's a junior fullstack developer with skills in Go, Python, React, TypeScript, and PostgreSQL. Contact him at kjbuta@gmail.com or +251 909 561 875 to discuss projects or collaboration."}
+];
+
+function toggleChat(){document.getElementById('chatPanel').classList.toggle('open')}
+
+function sendChat(){
+  const input=document.getElementById('chatInput');
+  const msg=input.value.trim();
+  if(!msg)return;
+  addMsg(msg,'user');
+  input.value='';
+  setTimeout(()=>{addMsg(getResponse(msg),'bot')},400);
+}
+
+function addMsg(text,type){
+  const div=document.createElement('div');
+  div.className='chat-msg '+type;
+  div.textContent=text;
+  const c=document.getElementById('chatMessages');
+  c.appendChild(div);
+  c.scrollTop=c.scrollHeight;
+}
+
+function getResponse(q){
+  const lower=q.toLowerCase();
+  let best=null,bestScore=0;
+  for(const e of KB){
+    let s=0;
+    for(const k of e.k){if(lower.includes(k))s++}
+    if(s>bestScore){bestScore=s;best=e}
+  }
+  return best&&bestScore>0?best.a:"I can tell you about Kalid's skills, projects, education at A2SV and ASTU, tech stack, and how to get in touch. What would you like to know?";
+}
+</script>
+</body>
+</html>
