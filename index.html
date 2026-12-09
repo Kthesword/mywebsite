@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kalid Adem - Developer Portfolio</title>
+<title>Kalid Adem — Software Engineer & AI Developer</title>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -19,195 +19,313 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 .bg-mesh .orb:nth-child(1){width:500px;height:500px;background:radial-gradient(circle,rgba(59,130,246,0.15),transparent 70%);top:-10%;left:-5%}
 .bg-mesh .orb:nth-child(2){width:400px;height:400px;background:radial-gradient(circle,rgba(139,92,246,0.12),transparent 70%);bottom:10%;right:-5%;animation-delay:-7s}
 .bg-mesh .orb:nth-child(3){width:350px;height:350px;background:radial-gradient(circle,rgba(236,72,153,0.08),transparent 70%);top:40%;left:30%;animation-delay:-14s}
+.bg-mesh .orb:nth-child(4){width:280px;height:280px;background:radial-gradient(circle,rgba(6,182,212,0.1),transparent 70%);top:15%;right:20%;animation-delay:-10s}
 @keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-40px) scale(1.1)}66%{transform:translate(-20px,30px) scale(0.9)}}
 
 .container{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 24px}
 
 .glass-nav{position:fixed;top:0;left:0;right:0;z-index:100;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(5,5,16,0.7);border-bottom:1px solid var(--glass-border)}
 .nav-inner{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between}
-.nav-brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:700;text-decoration:none;color:var(--violet)}
-.nav-brand svg{width:28px;height:28px}
+.nav-brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:700;text-decoration:none;background:linear-gradient(135deg,var(--blue),var(--violet));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .nav-links{display:flex;gap:20px}
-.nav-links a{color:var(--text-dim);text-decoration:none;font-size:0.9rem;transition:color 0.3s}
+.nav-links a{color:var(--text-dim);text-decoration:none;font-size:0.88rem;transition:color 0.3s}
 .nav-links a:hover{color:var(--violet)}
+.nav-cta{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff!important;-webkit-text-fill-color:#fff!important;padding:6px 16px;border-radius:8px;font-weight:600;font-size:.85rem}
 
-.hero{padding:120px 0 60px;text-align:center}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;background:var(--glass);border:1px solid var(--glass-border);border-radius:999px;font-size:0.8rem;color:var(--cyan);letter-spacing:1px;margin-bottom:24px}
-.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;line-height:1.1;margin-bottom:16px}
-.hero h1 .accent{background:linear-gradient(135deg,var(--blue),var(--violet),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.hero p{font-size:1.1rem;color:var(--text-dim);max-width:600px;margin:0 auto 32px}
-.hero-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
-.hero-btn{padding:12px 28px;border-radius:999px;text-decoration:none;font-size:0.9rem;font-weight:600;transition:all 0.3s}
-.hero-btn.primary{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff}
-.hero-btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(139,92,246,0.3)}
-.hero-btn.secondary{background:var(--glass);border:1px solid var(--glass-border);color:var(--text)}
-.hero-btn.secondary:hover{border-color:var(--violet);color:var(--violet)}
+.hero{padding:140px 0 80px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);padding:6px 16px;border-radius:50px;font-size:0.78rem;color:var(--cyan);letter-spacing:1px;margin-bottom:1.5rem;text-transform:uppercase}
+.hero h1{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:800;line-height:1.1;margin-bottom:1rem}
+.accent{background:linear-gradient(135deg,var(--blue),var(--violet),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{color:var(--text-dim);font-size:1.1rem;max-width:600px;margin:0 auto 2rem}
+.hero-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-btn{padding:12px 28px;border-radius:12px;text-decoration:none;font-weight:700;font-size:0.95rem;transition:all 0.3s}
+.hero-btn.primary{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;box-shadow:0 4px 20px rgba(139,92,246,0.3)}
+.hero-btn.primary:hover{transform:translateY(-2px);box-shadow:0 6px 30px rgba(139,92,246,0.4)}
+.hero-btn.secondary{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);color:var(--text)}
+.hero-btn.secondary:hover{border-color:var(--violet)}
 
-.section-title{font-size:1.6rem;font-weight:700;text-align:center;margin-bottom:40px}
-.section-title .accent{color:var(--violet)}
+.section-title{font-size:1.8rem;font-weight:700;text-align:center;margin-bottom:2.5rem}
+section{padding:60px 0}
+
+/* Stats Banner */
+.stats-banner{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2.5rem}
+.stat-card{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:all .3s}
+.stat-card:hover{border-color:var(--violet);transform:translateY(-3px)}
+.stat-num{font-size:1.6rem;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--violet));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-label{font-size:.72rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-top:.2rem}
 
 /* About */
-.about{margin-bottom:80px}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.about-text h3{font-size:1.3rem;margin-bottom:16px;color:var(--text)}
-.about-text p{color:var(--text-dim);font-size:0.95rem;margin-bottom:16px}
-.about-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.stat-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;padding:20px;text-align:center;backdrop-filter:blur(10px)}
-.stat-num{font-size:1.8rem;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--violet));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.stat-label{font-size:0.8rem;color:var(--text-dim);margin-top:4px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-text h3{font-size:1.3rem;margin-bottom:.8rem}
+.about-text p{color:var(--text-dim);font-size:.92rem;margin-bottom:.8rem}
+
+/* Experience */
+.timeline{max-width:800px;margin:0 auto;position:relative}
+.timeline::before{content:'';position:absolute;left:20px;top:0;bottom:0;width:2px;background:linear-gradient(var(--blue),var(--violet),var(--pink))}
+.tl-item{position:relative;padding-left:55px;margin-bottom:2rem}
+.tl-dot{position:absolute;left:12px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--violet);border:3px solid var(--bg);box-shadow:0 0 10px rgba(139,92,246,.5)}
+.tl-card{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.3rem;transition:all .3s}
+.tl-card:hover{border-color:var(--violet);transform:translateX(4px)}
+.tl-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:.5rem;margin-bottom:.5rem}
+.tl-role{font-weight:700;font-size:1rem;color:#fff}
+.tl-period{font-size:.75rem;color:var(--cyan);background:rgba(6,182,212,.1);padding:3px 10px;border-radius:50px}
+.tl-company{font-size:.88rem;color:var(--violet);font-weight:600;margin-bottom:.4rem}
+.tl-desc{font-size:.82rem;color:var(--text-dim);line-height:1.6}
+.tl-tech{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.tl-tech span{font-size:.68rem;background:rgba(139,92,246,.1);border:1px solid rgba(139,92,246,.15);padding:2px 8px;border-radius:50px;color:var(--text-dim)}
 
 /* Projects */
-.projects{margin-bottom:80px}
-.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.project-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(10px);transition:transform 0.3s,border-color 0.3s}
-.project-card:hover{transform:translateY(-4px);border-color:var(--violet)}
-.project-img{height:180px;background:linear-gradient(135deg,rgba(59,130,246,0.2),rgba(139,92,246,0.2));display:flex;align-items:center;justify-content:center;font-size:3rem;border-bottom:1px solid var(--glass-border)}
-.project-info{padding:20px}
-.project-info h3{font-size:1.05rem;margin-bottom:8px}
-.project-info p{font-size:0.85rem;color:var(--text-dim);margin-bottom:12px}
-.project-link{color:var(--cyan);text-decoration:none;font-size:0.85rem;font-weight:600;display:inline-flex;align-items:center;gap:4px}
-.project-link:hover{color:var(--violet)}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.3rem}
+.project-card{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.5rem;transition:all 0.4s}
+.project-card:hover{border-color:var(--violet);transform:translateY(-4px);box-shadow:var(--glow)}
+.project-badge{display:inline-block;font-size:.65rem;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;padding:3px 10px;border-radius:50px;margin-bottom:.6rem;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.project-card h3{font-size:1.05rem;font-weight:700;margin-bottom:.3rem}
+.project-sub{font-size:.78rem;color:var(--cyan);margin-bottom:.5rem}
+.project-card p{font-size:.82rem;color:var(--text-dim);margin-bottom:.8rem;line-height:1.5}
+.project-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:.8rem}
+.project-tags span{font-size:.68rem;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.15);padding:2px 8px;border-radius:50px;color:var(--text-dim)}
+.project-link{color:var(--violet);text-decoration:none;font-size:.85rem;font-weight:600;transition:color .3s}
+.project-link:hover{color:var(--pink)}
 
 /* Skills */
-.skills{margin-bottom:80px}
-.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.skill-tag{background:var(--glass);border:1px solid var(--glass-border);border-radius:12px;padding:16px;text-align:center;font-size:0.88rem;backdrop-filter:blur(10px);transition:border-color 0.3s}
-.skill-tag:hover{border-color:var(--violet)}
-.skill-icon{font-size:1.5rem;margin-bottom:6px}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.skill-category{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.2rem;transition:all .3s}
+.skill-category:hover{border-color:var(--violet)}
+.skill-cat-title{font-size:.85rem;font-weight:700;color:var(--cyan);margin-bottom:.6rem;text-transform:uppercase;letter-spacing:.5px}
+.skill-items{display:flex;flex-wrap:wrap;gap:.35rem}
+.skill-items span{font-size:.78rem;background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.12);padding:4px 10px;border-radius:8px;color:var(--text-dim);transition:all .3s}
+.skill-items span:hover{background:rgba(139,92,246,.2);color:#fff}
 
 /* Contact */
-.contact{margin-bottom:80px}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.contact-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(10px);text-align:center}
-.contact-card h4{color:var(--violet);margin-bottom:8px;font-size:0.95rem}
-.contact-card p{color:var(--text-dim);font-size:0.9rem}
-.contact-card a{color:var(--cyan);text-decoration:none}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;max-width:800px;margin:0 auto}
+.contact-card{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.3rem;text-align:center;transition:all .3s}
+.contact-card:hover{border-color:var(--violet);transform:translateY(-3px)}
+.contact-card h4{font-size:1.1rem;margin-bottom:.4rem}
+.contact-card p{font-size:.88rem;color:var(--text-dim)}
+.contact-card a{color:var(--violet);text-decoration:none}
+.contact-card a:hover{color:var(--pink)}
 
-.footer{text-align:center;padding:40px 0;border-top:1px solid var(--glass-border);color:var(--text-dim);font-size:0.85rem}
+.footer{text-align:center;padding:3rem 0;border-top:1px solid var(--glass-border);margin-top:2rem}
+.footer p{font-size:.78rem;color:var(--text-dim);opacity:.6}
 .footer a{color:var(--violet);text-decoration:none}
 
-/* Chatbot */
-.chat-toggle{position:fixed;bottom:24px;right:24px;z-index:200;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(139,92,246,0.3);transition:transform 0.3s}
-.chat-toggle:hover{transform:scale(1.1)}
-.chat-toggle svg{width:28px;height:28px;fill:#fff}
-.chat-panel{position:fixed;bottom:90px;right:24px;z-index:200;width:380px;max-height:500px;border-radius:var(--radius);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(5,5,16,0.92);border:1px solid var(--glass-border);display:none;flex-direction:column;box-shadow:var(--glow)}
+/* Chat */
+.chat-toggle{position:fixed;bottom:24px;right:24px;z-index:200;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));border:none;cursor:pointer;box-shadow:0 4px 20px rgba(139,92,246,0.4);display:flex;align-items:center;justify-content:center;transition:all .3s}
+.chat-toggle:hover{transform:scale(1.08)}
+.chat-toggle svg{width:24px;height:24px;fill:#fff}
+.chat-panel{position:fixed;bottom:94px;right:24px;z-index:200;width:370px;max-height:520px;background:rgba(5,5,16,0.92);backdrop-filter:blur(24px);border:1px solid var(--glass-border);border-radius:18px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 16px 50px rgba(0,0,0,0.5)}
 .chat-panel.open{display:flex}
-.chat-header{padding:16px;border-bottom:1px solid var(--glass-border);display:flex;align-items:center;justify-content:space-between}
-.chat-header h3{font-size:1rem;color:var(--violet)}
-.chat-close{background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:1.3rem}
-.chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;min-height:200px;max-height:340px}
-.chat-msg{max-width:85%;padding:10px 14px;border-radius:12px;font-size:0.88rem;line-height:1.5}
-.chat-msg.bot{background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.15);align-self:flex-start;color:var(--text)}
-.chat-msg.user{background:rgba(59,130,246,0.15);border:1px solid rgba(59,130,246,0.2);align-self:flex-end;color:var(--text)}
+.chat-header{padding:14px 16px;border-bottom:1px solid var(--glass-border);display:flex;align-items:center;justify-content:space-between}
+.chat-header h3{font-size:.92rem;display:flex;align-items:center;gap:6px}
+.chat-header .dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;animation:pu 2s infinite}
+@keyframes pu{0%,100%{opacity:1}50%{opacity:.4}}
+.chat-close{background:none;border:none;color:var(--text-dim);font-size:1.3rem;cursor:pointer;transition:color .3s}
+.chat-close:hover{color:#fff}
+.chat-messages{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:260px}
+.chat-msg{max-width:85%;padding:10px 14px;border-radius:14px;font-size:.82rem;line-height:1.5;animation:mi .3s ease}
+@keyframes mi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.chat-msg.bot{background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.15);align-self:flex-start;color:var(--text);border-bottom-left-radius:4px}
+.chat-msg.user{background:linear-gradient(135deg,var(--blue),var(--violet));align-self:flex-end;color:#fff;border-bottom-right-radius:4px}
+.chat-sug{padding:6px 12px;display:flex;flex-wrap:wrap;gap:4px}
+.chat-sug button{background:rgba(139,92,246,.08);border:1px solid rgba(139,92,246,.12);color:var(--text-dim);padding:4px 10px;border-radius:50px;font-size:.7rem;cursor:pointer;transition:all .3s}
+.chat-sug button:hover{background:rgba(139,92,246,.2);color:#fff;border-color:var(--violet)}
 .chat-input-area{padding:12px;border-top:1px solid var(--glass-border);display:flex;gap:8px}
-.chat-input-area input{flex:1;background:rgba(139,92,246,0.06);border:1px solid var(--glass-border);border-radius:999px;padding:10px 16px;color:var(--text);font-size:0.88rem;outline:none}
+.chat-input-area input{flex:1;background:rgba(139,92,246,0.06);border:1px solid var(--glass-border);border-radius:999px;padding:10px 16px;color:var(--text);font-size:0.85rem;outline:none}
 .chat-input-area input::placeholder{color:var(--text-dim)}
 .chat-input-area input:focus{border-color:var(--violet)}
-.chat-input-area button{background:var(--violet);border:none;border-radius:50%;width:38px;height:38px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.chat-input-area button{background:linear-gradient(135deg,var(--blue),var(--violet));border:none;border-radius:50%;width:38px;height:38px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.chat-input-area button:hover{transform:scale(1.05)}
 .chat-input-area button svg{width:18px;height:18px;fill:#fff}
 
 @media(max-width:768px){
   .nav-links{display:none}
   .about-grid{grid-template-columns:1fr}
+  .project-grid{grid-template-columns:1fr}
+  .stats-banner{grid-template-columns:repeat(2,1fr)}
   .chat-panel{width:calc(100% - 32px);right:16px;bottom:84px}
+  .tl-item{padding-left:45px}
 }
 </style>
 </head>
 <body>
-<div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+<div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
 
 <nav class="glass-nav">
   <div class="nav-inner">
-    <a href="#" class="nav-brand">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
-      Kalid.dev
-    </a>
+    <a href="#" class="nav-brand">&#60;/&#62; Kalid.dev</a>
     <div class="nav-links">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
+      <a href="https://github.com/Kthesword" target="_blank" class="nav-cta">GitHub ↗</a>
     </div>
   </div>
 </nav>
 
 <div class="container">
   <section class="hero">
-    <div class="hero-badge">WEB DEVELOPER &middot; BACKEND ENGINEER &middot; PYTHON DEV</div>
+    <div class="hero-badge">&#9889; Software Engineer &middot; AI Developer &middot; A2SV Trainee</div>
     <h1>Hi, I'm <span class="accent">Kalid Adem</span></h1>
-    <p>Junior fullstack developer building modern web applications with Go, Python, React, and more. Based in Addis Ababa, Ethiopia.</p>
+    <p>Software Engineer building scalable web apps, distributed platforms, and AI-driven systems. Currently engineering OpsFlow at GoldenAge Technology PLC.</p>
     <div class="hero-links">
       <a href="#projects" class="hero-btn primary">View Projects</a>
       <a href="#contact" class="hero-btn secondary">Get In Touch</a>
+      <a href="https://linkedin.com/in/kalid-adem" target="_blank" class="hero-btn secondary">LinkedIn ↗</a>
+    </div>
+    <div class="stats-banner">
+      <div class="stat-card"><div class="stat-num">15+</div><div class="stat-label">Projects Built</div></div>
+      <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Internships</div></div>
+      <div class="stat-card"><div class="stat-num">A2SV</div><div class="stat-label">DSA Training</div></div>
+      <div class="stat-card"><div class="stat-num">ASTU</div><div class="stat-label">University</div></div>
     </div>
   </section>
 
   <!-- About -->
-  <section id="about" class="about">
+  <section id="about">
     <h2 class="section-title">About <span class="accent">Me</span></h2>
     <div class="about-grid">
       <div class="about-text">
-        <h3>Building the Future, One Line at a Time</h3>
-        <p>I'm a passionate developer from Ethiopia with experience in fullstack web development, backend engineering, and Python programming. I've worked on projects ranging from CLI tools and APIs to interactive GIS mapping suites.</p>
-        <p>At A2SV, I honed my data structures and algorithms skills in Python, and I enjoy mentoring beginner students at ASTU. I'm always learning and building new things.</p>
+        <h3>Engineering Software That Matters</h3>
+        <p>I'm a Software Engineer from Addis Ababa, Ethiopia. I specialize in building scalable web applications using Go, Python, React, TypeScript, and Next.js. My experience spans enterprise platforms, healthcare apps, and open-source tools.</p>
+        <p>At A2SV (Africa to Silicon Valley), I sharpened my algorithms and problem-solving skills in Python. I've contributed to production systems at GoldenAge Technology and built healthcare solutions at A2SV's summer internship.</p>
+        <p>I mentor beginner students at ASTU, helping them discover the joy of programming and building their first projects.</p>
       </div>
-      <div class="about-stats">
-        <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Projects Built</div></div>
-        <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Languages</div></div>
-        <div class="stat-card"><div class="stat-num">A2SV</div><div class="stat-label">DSA Training</div></div>
-        <div class="stat-card"><div class="stat-num">ASTU</div><div class="stat-label">University</div></div>
+      <div>
+        <div class="stats-banner">
+          <div class="stat-card"><div class="stat-num">Go</div><div class="stat-label">Backend</div></div>
+          <div class="stat-card"><div class="stat-num">React</div><div class="stat-label">Frontend</div></div>
+          <div class="stat-card"><div class="stat-num">Python</div><div class="stat-label">DSA & AI</div></div>
+          <div class="stat-card"><div class="stat-num">TS</div><div class="stat-label">Type-Safe</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div class="tl-role">Software Engineering Intern</div>
+            <span class="tl-period">Jul 2026 – Sep 2026</span>
+          </div>
+          <div class="tl-company">GoldenAge Technology PLC — Addis Ababa</div>
+          <div class="tl-desc">Engineered OpsFlow, an enterprise operations platform for asset management, approval pipelines, and executive dashboards. Built end-to-end features across Next.js 16 frontend and NestJS 11 backend. Implemented RBAC, WebSocket collaboration, and automated cron services.</div>
+          <div class="tl-tech"><span>Next.js 16</span><span>NestJS 11</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Socket.IO</span><span>Turborepo</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div class="tl-role">Software Engineering Intern</div>
+            <span class="tl-period">Summer 2025</span>
+          </div>
+          <div class="tl-company">Africa to Silicon Valley (A2SV) — Remote</div>
+          <div class="tl-desc">Collaborated on Remedymate, a healthcare app for medication tracking and clinical scheduling. Implemented auth flows, dynamic notifications, and interactive UI using React, Firebase, and Tailwind CSS. Followed TDD and agile sprint workflows.</div>
+          <div class="tl-tech"><span>React</span><span>TypeScript</span><span>Firebase</span><span>Tailwind CSS</span><span>Node.js</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div class="tl-role">Student Mentor</div>
+            <span class="tl-period">2024 – Present</span>
+          </div>
+          <div class="tl-company">ASTU MSJ — Adama, Ethiopia</div>
+          <div class="tl-desc">Mentored and guided beginner students in programming fundamentals, helping them build their first projects and develop problem-solving skills.</div>
+          <div class="tl-tech"><span>Python</span><span>HTML/CSS</span><span>JavaScript</span><span>Mentoring</span></div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="projects">
+  <section id="projects">
     <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
     <div class="project-grid">
       <div class="project-card">
-        <div class="project-img">&#127902;</div>
-        <div class="project-info">
-          <h3>Movie Ranking</h3>
-          <p>A fun project ranking favorite movies with styled HTML and responsive layout.</p>
-          <a href="./public/movie-ranking.html" class="project-link">View Project &rarr;</a>
-        </div>
+        <div class="project-badge">Featured / Production</div>
+        <h3>OpsFlow</h3>
+        <div class="project-sub">Enterprise Operations Platform</div>
+        <p>Multi-stage approval automation, real-time WebSocket collaboration, server-side RBAC, and live executive analytics dashboards.</p>
+        <div class="project-tags"><span>Next.js 16</span><span>NestJS 11</span><span>PostgreSQL</span><span>Prisma</span><span>Socket.IO</span></div>
+        <a href="https://github.com/Kthesword/opsflow-test" target="_blank" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card">
-        <div class="project-img">&#127874;</div>
-        <div class="project-info">
-          <h3>Birthday Invitation</h3>
-          <p>A creative birthday invitation page with event details and RSVP information.</p>
-          <a href="./public/birthday-invite.html" class="project-link">View Project &rarr;</a>
-        </div>
+        <div class="project-badge">Healthcare</div>
+        <h3>Remedymate</h3>
+        <div class="project-sub">Healthcare Web & Mobile App</div>
+        <p>Medication tracking and clinical appointment scheduling app built during A2SV internship with agile team workflows.</p>
+        <div class="project-tags"><span>React</span><span>Firebase</span><span>TypeScript</span><span>Tailwind</span></div>
+        <a href="#" class="project-link">A2SV Project</a>
       </div>
       <div class="project-card">
-        <div class="project-img">&#128187;</div>
-        <div class="project-info">
-          <h3>Portfolio Website</h3>
-          <p>This very website! Built with modern glass morphism design and an AI chatbot assistant.</p>
-          <a href="https://github.com/Kthesword/mywebsite" target="_blank" class="project-link">View on GitHub &rarr;</a>
-        </div>
+        <div class="project-badge">Full-Stack</div>
+        <h3>E-Commerce Marketplace</h3>
+        <div class="project-sub">Multi-Vendor Platform</div>
+        <p>Sellers and buyers marketplace with Go backend and Next.js frontend, featuring product listings, auth, and order management.</p>
+        <div class="project-tags"><span>Go</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
+        <a href="https://github.com/Kthesword/marketplace" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+      <div class="project-card">
+        <div class="project-badge">Backend API</div>
+        <h3>Expense Tracker API</h3>
+        <div class="project-sub">RESTful Financial API</div>
+        <p>Full REST API for expense management with JWT auth, category filtering, and PostgreSQL persistence. Deployed on Render.</p>
+        <div class="project-tags"><span>Go</span><span>Gin</span><span>GORM</span><span>PostgreSQL</span><span>JWT</span></div>
+        <a href="https://github.com/Kthesword/expense-tracker-api" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+      <div class="project-card">
+        <div class="project-badge">GIS</div>
+        <h3>ASTU Geophysical Map</h3>
+        <div class="project-sub">Interactive Mapping Application</div>
+        <p>Interactive GIS web app for geophysical data visualization with multi-layer maps, filters, and data analysis tools.</p>
+        <div class="project-tags"><span>Python</span><span>Streamlit</span><span>Folium</span><span>Pandas</span></div>
+        <a href="https://github.com/Kthesword/astu_geophysical_map" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+      <div class="project-card">
+        <div class="project-badge">AI / Automation</div>
+        <h3>Telegram AI Bot</h3>
+        <div class="project-sub">AI-Powered Messaging Bot</div>
+        <p>Telegram bot with AI capabilities for automated messaging, channel management, and intelligent responses.</p>
+        <div class="project-tags"><span>Python</span><span>Telethon</span><span>AI/ML</span></div>
+        <a href="https://github.com/Kthesword/telegram-ai" target="_blank" class="project-link">View on GitHub →</a>
       </div>
     </div>
   </section>
 
   <!-- Skills -->
-  <section id="skills" class="skills">
+  <section id="skills">
     <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
-    <div class="skill-grid">
-      <div class="skill-tag"><div class="skill-icon">&#128013;</div>Python</div>
-      <div class="skill-tag"><div class="skill-icon">&#9881;</div>Go</div>
-      <div class="skill-tag"><div class="skill-icon">&#9883;</div>React</div>
-      <div class="skill-tag"><div class="skill-icon">&#128196;</div>HTML/CSS</div>
-      <div class="skill-tag"><div class="skill-icon">&#9889;</div>JavaScript</div>
-      <div class="skill-tag"><div class="skill-icon">&#128424;</div>TypeScript</div>
-      <div class="skill-tag"><div class="skill-icon">&#128451;</div>PostgreSQL</div>
-      <div class="skill-tag"><div class="skill-icon">&#128640;</div>Git/GitHub</div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-cat-title">&#9881; Backend</div>
+        <div class="skill-items"><span>Go</span><span>Gin</span><span>NestJS</span><span>Node.js</span><span>Python</span><span>Express</span><span>REST APIs</span><span>WebSockets</span></div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-title">&#9883; Frontend</div>
+        <div class="skill-items"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>HTML/CSS</span><span>JavaScript</span><span>Vite</span></div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-title">&#128451; Data & DevOps</div>
+        <div class="skill-items"><span>PostgreSQL</span><span>Prisma</span><span>GORM</span><span>Firebase</span><span>Docker</span><span>Git/GitHub</span><span>Turborepo</span></div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-title">&#128161; Specialties</div>
+        <div class="skill-items"><span>DSA (A2SV)</span><span>RBAC</span><span>WebSocket Collab</span><span>GIS Mapping</span><span>AI/Chatbots</span><span>Competitive Programming</span></div>
+      </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="contact">
+  <section id="contact">
     <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
     <div class="contact-grid">
       <div class="contact-card">
@@ -220,13 +338,17 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
       </div>
       <div class="contact-card">
         <h4>&#128205; Location</h4>
-        <p>Ayertena, Addis Ababa, Ethiopia</p>
+        <p>Addis Ababa, Ethiopia</p>
+      </div>
+      <div class="contact-card">
+        <h4>&#128279; Links</h4>
+        <p><a href="https://github.com/Kthesword" target="_blank">GitHub</a> &middot; <a href="https://linkedin.com/in/kalid-adem" target="_blank">LinkedIn</a></p>
       </div>
     </div>
   </section>
 
   <footer class="footer">
-    <p>&copy; 2024 Kalid Adem &middot; <a href="https://github.com/Kthesword" target="_blank">GitHub</a></p>
+    <p>&copy; 2024 Kalid Adem &middot; <a href="https://github.com/Kthesword" target="_blank">GitHub</a> &middot; <a href="https://linkedin.com/in/kalid-adem" target="_blank">LinkedIn</a></p>
   </footer>
 </div>
 
@@ -236,11 +358,17 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 
 <div class="chat-panel" id="chatPanel">
   <div class="chat-header">
-    <h3>Chat with Kalid's AI</h3>
+    <h3><span class="dot"></span> Kalid's AI Assistant</h3>
     <button class="chat-close" onclick="toggleChat()">&times;</button>
   </div>
   <div class="chat-messages" id="chatMessages">
-    <div class="chat-msg bot">Hey! I'm Kalid's portfolio assistant. Ask me about his skills, projects, or background!</div>
+    <div class="chat-msg bot">Hey! I'm Kalid's portfolio assistant. Ask me about his experience, skills, projects, or how to get in touch!</div>
+  </div>
+  <div class="chat-sug">
+    <button onclick="askQ(this)">Experience?</button>
+    <button onclick="askQ(this)">Tech stack?</button>
+    <button onclick="askQ(this)">OpsFlow?</button>
+    <button onclick="askQ(this)">Contact info?</button>
   </div>
   <div class="chat-input-area">
     <input type="text" id="chatInput" placeholder="Ask about Kalid..." onkeypress="if(event.key==='Enter')sendChat()">
@@ -250,20 +378,24 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 
 <script>
 const KB=[
-  {k:["who","about","kalid","introduce","yourself"],a:"Kalid Adem is a junior fullstack developer from Addis Ababa, Ethiopia. He specializes in web development, backend engineering, and Python programming. He studied at Adama Science and Technology University (ASTU) and trained in DSA at A2SV."},
-  {k:["skill","tech","stack","language","programming"],a:"Kalid's tech stack includes: Python (DSA, automation, web scraping), Go (CLI tools, REST APIs, backend services), React and TypeScript (frontend), HTML/CSS/JavaScript (web), PostgreSQL (databases), and Git/GitHub for version control."},
-  {k:["project","portfolio","work","built"],a:"Kalid has built 10+ projects including: GitHub Trending Repos CLI (Go), Expense Tracker API (Go/Gin/PostgreSQL), Marketplace (Go/Next.js), ASTU Geophysical Map (Python/Streamlit), Library Management System, Telegram AI Bot, Web Capture tool, and more."},
-  {k:["a2sv","dsa","algorithm","data structure","competitive"],a:"Kalid trained at A2SV (Africa to Silicon Valley) where he built strong skills in Data Structures and Algorithms using Python. He practiced competitive programming and problem-solving, which strengthened his engineering fundamentals."},
-  {k:["astu","university","school","education","study"],a:"Kalid studied at Adama Science and Technology University (ASTU) in Ethiopia. He also mentored and guided beginner students at the ASTU MSJ (Maker Space Junction), helping them learn programming fundamentals."},
-  {k:["go","golang","backend","api","cli"],a:"Kalid has built several Go projects: GitHub Trending Repos CLI (stdlib + Cobra), Expense Tracker API (Gin + GORM + PostgreSQL + JWT), GitHub Activity CLI (stdlib only), and a multi-vendor Marketplace (Go backend + Next.js frontend)."},
-  {k:["python","script","automat"],a:"Kalid is experienced with Python, having built projects like the ASTU Geophysical Map (Streamlit + Folium), Web Capture tool (Playwright), Telegram AI Bot (Telethon), and extensive DSA practice at A2SV."},
-  {k:["contact","email","phone","reach","hire"],a:"You can reach Kalid at: Email: kjbuta@gmail.com, Phone: +251 909 561 875. He's based in Ayertena, Addis Ababa, Ethiopia. Find him on GitHub at github.com/Kthesword."},
-  {k:["location","where","live","based","ethiopia","addis"],a:"Kalid is based in Ayertena, Addis Ababa, Ethiopia. He studied at ASTU (Adama Science and Technology University) in Adama, Ethiopia."},
-  {k:["github","repository","repo","code","open source"],a:"Kalid's GitHub profile is github.com/Kthesword. He has repositories for portfolio, marketplace, expense tracker, GitHub trending repos, geophysical mapping, library management, telegram bot, web capture tool, and competitive programming solutions."},
-  {k:["mentor","teach","guide","student","help"],a:"Kalid has mentored and guided beginner students at ASTU MSJ (Adama Science and Technology University Maker Space Junction), helping newcomers learn programming fundamentals and get started with development."},
-  {k:["frontend","react","web","website","ui"],a:"Kalid builds frontends with React, TypeScript, and modern CSS. He's experienced with Vite, responsive design, and creating polished UIs with glass morphism effects, animated backgrounds, and interactive components."},
-  {k:["database","postgresql","sql","data"],a:"Kalid works with PostgreSQL for backend projects. His Expense Tracker API uses GORM with PostgreSQL for data persistence, and his Marketplace project uses PostgreSQL for multi-vendor e-commerce data."},
-  {k:["hire","freelance","available","work together","collaborate"],a:"Kalid is open to opportunities! He's a junior fullstack developer with skills in Go, Python, React, TypeScript, and PostgreSQL. Contact him at kjbuta@gmail.com or +251 909 561 875 to discuss projects or collaboration."}
+  {k:["who","about","kalid","introduce","yourself","tell me"],a:"Kalid Adem is a Software Engineer & AI Developer based in Addis Ababa, Ethiopia. He builds scalable web apps, distributed platforms, and AI-driven systems. Currently a Software Engineering Intern at GoldenAge Technology PLC, engineering OpsFlow — an enterprise operations platform."},
+  {k:["experience","work","job","intern","career","professional"],a:"Kalid has two key internships: 1) Software Engineering Intern at GoldenAge Technology PLC (Jul–Sep 2026), engineering OpsFlow with Next.js 16, NestJS 11, PostgreSQL, and WebSockets. 2) Software Engineering Intern at A2SV (Summer 2025), building Remedymate healthcare app with React, Firebase, and TypeScript. He also mentors students at ASTU."},
+  {k:["opsflow","goldenage","enterprise","operations","current"],a:"OpsFlow is an enterprise operations platform Kalid is building at GoldenAge Technology PLC. It features multi-stage approval automation, real-time WebSocket collaboration via Socket.IO, server-enforced RBAC, executive analytics dashboards, and automated cron snapshot services. Built with Next.js 16, NestJS 11, TypeScript, PostgreSQL, Prisma ORM, and Turborepo."},
+  {k:["a2sv","remedymate","healthcare","africa","silicon valley"],a:"At A2SV (Africa to Silicon Valley), Kalid completed a Software Engineering Internship in Summer 2025. He worked on Remedymate, a healthcare app for medication tracking and clinical appointment scheduling. He also trained extensively in Data Structures and Algorithms using Python."},
+  {k:["skill","tech","stack","language","programming","tools"],a:"Kalid's tech stack: Backend — Go, Gin, NestJS, Node.js, Python, REST APIs, WebSockets. Frontend — React, Next.js, TypeScript, Tailwind CSS, Vite. Data — PostgreSQL, Prisma, GORM, Firebase. DevOps — Docker, Git/GitHub, Turborepo. Specialties — DSA, RBAC, GIS Mapping, AI/Chatbots."},
+  {k:["project","portfolio","built","work","showcase"],a:"Key projects: OpsFlow (enterprise platform, Next.js+NestJS), Remedymate (healthcare, React+Firebase), E-Commerce Marketplace (Go+Next.js), Expense Tracker API (Go+Gin+PostgreSQL), ASTU Geophysical Map (Python+Streamlit), Telegram AI Bot (Python+Telethon), Kindi Hub (trainee management), and 10+ more on GitHub."},
+  {k:["go","golang","backend","api","cli"],a:"Kalid has built several Go projects: OpsFlow backend concepts, E-Commerce Marketplace (Go backend + Next.js frontend), Expense Tracker API (Gin + GORM + PostgreSQL + JWT), GitHub Trending Repos CLI (Cobra), GitHub Activity CLI (stdlib only), and Library Management System (Docker + MVC)."},
+  {k:["python","dsa","algorithm","data structure","competitive"],a:"Kalid is experienced with Python from A2SV's intensive DSA training. He's built the ASTU Geophysical Map (Streamlit + Folium), Web Capture tool (Playwright), Telegram AI Bot (Telethon), and solved 100+ competitive programming problems. He also mentors students in Python fundamentals."},
+  {k:["react","next","frontend","typescript","web","ui"],a:"Kalid builds frontends with React, Next.js, and TypeScript. His portfolio itself is a React app with Vite, Framer Motion, and Tailwind CSS. He used React and Firebase for Remedymate at A2SV, and Next.js 16 for OpsFlow at GoldenAge Technology."},
+  {k:["contact","email","phone","reach","hire","connect"],a:"Reach Kalid at: Email: kjbuta@gmail.com | Phone: +251 909 561 875 | GitHub: github.com/Kthesword | LinkedIn: linkedin.com/in/kalid-adem. He's based in Addis Ababa, Ethiopia and is open to engineering opportunities."},
+  {k:["education","university","school","astu","study","degree"],a:"Kalid studies at Adama Science and Technology University (ASTU) in Adama, Ethiopia. He's trained in DSA through A2SV's program and mentors beginner students at ASTU's Maker Space Junction (MSJ)."},
+  {k:["mentor","teach","guide","student","community"],a:"Kalid actively mentors beginner students at ASTU MSJ (Maker Space Junction), helping newcomers learn programming fundamentals, build their first projects, and develop problem-solving skills. He believes in giving back to the developer community."},
+  {k:["database","postgresql","sql","prisma","data","storage"],a:"Kalid works with PostgreSQL across multiple projects — OpsFlow uses Prisma ORM with PostgreSQL, the Expense Tracker API uses GORM with PostgreSQL, and the Marketplace project has a PostgreSQL backend. He's also experienced with Firebase for real-time data."},
+  {k:["hire","freelance","available","opportunity","collaborate","open"],a:"Kalid is open to software engineering opportunities! He brings experience in Go, Python, React, TypeScript, Next.js, and PostgreSQL, with production experience at GoldenAge Technology and A2SV. Contact him at kjbuta@gmail.com to discuss projects or roles."},
+  {k:["location","where","live","based","ethiopia","addis"],a:"Kalid is based in Addis Ababa, Ethiopia. He studies at ASTU (Adama Science and Technology University) in Adama, and has worked both locally at GoldenAge Technology PLC and remotely for A2SV."},
+  {k:["github","repo","open source","code","repository"],a:"Kalid's GitHub is github.com/Kthesword with 15+ repositories including OpsFlow, Marketplace, Expense Tracker API, ASTU Geophysical Map, Telegram AI Bot, A2SV projects, competitive programming solutions, and more. All repos feature glass morphism docs pages with AI chatbot assistants."},
+  {k:["websocket","realtime","socket","collaboration"],a:"Kalid has implemented real-time collaboration features using Socket.IO in OpsFlow at GoldenAge Technology. He built room-scoped WebSocket connections for zero-refresh collaborative workflows across the enterprise platform."},
+  {k:["docker","devops","deploy","deployment","cloud"],a:"Kalid uses Docker for containerization (Library Management System has Docker Compose setup), Turborepo for monorepo management (OpsFlow), Git/GitHub for version control, and has deployed projects on Render. He's familiar with CI/CD workflows."}
 ];
 
 function toggleChat(){document.getElementById('chatPanel').classList.toggle('open')}
@@ -275,6 +407,11 @@ function sendChat(){
   addMsg(msg,'user');
   input.value='';
   setTimeout(()=>{addMsg(getResponse(msg),'bot')},400);
+}
+
+function askQ(b){
+  addMsg(b.textContent,'user');
+  setTimeout(()=>{addMsg(getResponse(b.textContent),'bot')},400);
 }
 
 function addMsg(text,type){
@@ -291,10 +428,10 @@ function getResponse(q){
   let best=null,bestScore=0;
   for(const e of KB){
     let s=0;
-    for(const k of e.k){if(lower.includes(k))s++}
+    for(const k of e.k){if(lower.includes(k))s+=k.length}
     if(s>bestScore){bestScore=s;best=e}
   }
-  return best&&bestScore>0?best.a:"I can tell you about Kalid's skills, projects, education at A2SV and ASTU, tech stack, and how to get in touch. What would you like to know?";
+  return best&&bestScore>2?best.a:"I can tell you about Kalid's experience at GoldenAge Technology and A2SV, his projects (OpsFlow, Marketplace, Expense Tracker, etc.), tech stack, education at ASTU, mentoring, or how to get in touch. What would you like to know?";
 }
 </script>
 </body>
